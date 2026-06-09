@@ -11,7 +11,7 @@ LLMs available today.
 - Demonstrates how LLMs process and maintain conversation history
 
 ## About the Model
-This project uses **LLaMA 3.3 70B** by Meta, hosted on Groq's infrastructure.
+This project uses **LLaMA 3.3 70B Versatile** by Meta, hosted on Groq's infrastructure.
 Groq runs LLMs on their custom LPU (Language Processing Unit) chip which makes 
 inference significantly faster than standard GPU setups. The API is free to use.
 
