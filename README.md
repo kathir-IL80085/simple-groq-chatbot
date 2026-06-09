@@ -10,7 +10,7 @@ The bot maintains memory across the conversation — it remembers what you said 
 
 ## How to Run
 
-# Google Colab (recommended)
+## Google Colab (recommended)
 1. Open the notebook in Google Colab
 2. Go to Secrets (key icon on left sidebar)
 3. Add secret: name = `GROQ_API_KEY`, value = your Groq API key
